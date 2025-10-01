@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 7395a07bc560b2246bc5a94b81be24c0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bulletCloneTemplate: {fileID: 6198929720795198833, guid: a04003a5a427b3d4488a10e8f45b9084, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

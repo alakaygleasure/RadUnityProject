@@ -1,0 +1,4 @@
+repository "BulletsGame/BulletsGame@5773933785901@cloud"
+  path "/"
+    br "/main"
+    co "/main"
